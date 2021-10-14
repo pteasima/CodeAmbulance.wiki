@@ -1,0 +1,1 @@
+A MacOS app that allows programmers to connect and help each other.
